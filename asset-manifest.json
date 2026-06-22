@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/flora-memory/static/css/main.48d44d73.css",
+    "main.js": "/flora-memory/static/js/main.13e223a6.js",
+    "index.html": "/flora-memory/index.html",
+    "main.48d44d73.css.map": "/flora-memory/static/css/main.48d44d73.css.map",
+    "main.13e223a6.js.map": "/flora-memory/static/js/main.13e223a6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.48d44d73.css",
+    "static/js/main.13e223a6.js"
+  ]
+}
